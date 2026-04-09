@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #060F26;
+  --color-navy-900: #0B1F4A;
+  --color-navy-800: #1A3A7A;
+  --color-navy-700: #2A52A0;
+
+  --color-gold-400: #E8B84B;
+  --color-gold-500: #C8941A;
+  --color-gold-600: #A07010;
+
+  --color-cream-50:  #FAFAF7;
+  --color-cream-100: #F5E6C0;
+  --color-cream-200: #EDD49A;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
