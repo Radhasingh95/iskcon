@@ -1,4 +1,3 @@
-import React from 'react'
 import Navbar from './components/Navbar'
 import TopBar from './components/TopBar'
 import Hero from './components/Hero'

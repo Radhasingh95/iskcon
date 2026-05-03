@@ -1,4 +1,4 @@
-import React, { useState, Suspense, lazy } from 'react'
+import { useState, Suspense, lazy } from 'react'
 import { motion } from 'framer-motion'
 
 const cards = [
@@ -74,7 +74,7 @@ export default function Explore() {
   const [openCardIndex, setOpenCardIndex] = useState<number | null>(null)
 
   return (
-    <section className="bg-white py-20 px-6 relative">
+    <section id="events" className="bg-white py-20 px-6 relative">
       <div className="max-w-6xl mx-auto">
 
         {/* Header */}
@@ -87,7 +87,7 @@ export default function Explore() {
             whileInView="show"
             viewport={{ once: false, amount: 0.5 }}
           >
-            Visit Ghaziabad
+            Crossing Republik Congregation 
           </motion.p>
 
           <motion.h2
@@ -127,6 +127,7 @@ export default function Explore() {
         {/* Cards Grid — staggered */}
         <motion.div
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+          
           variants={cardContainer}
           initial="hidden"
           whileInView="show"

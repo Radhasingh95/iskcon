@@ -18,7 +18,7 @@ const faqs = [
 function FAQ({ q, a }: { q: string; a: string }) {
   const [open, setOpen] = useState(false)
   return (
-    <div id="contact" className="border-b border-gray-200 py-4">
+    <div  className="border-b border-gray-200 py-4">
       <button
         onClick={() => setOpen(!open)}
         className="w-full flex items-center justify-between text-left gap-4"
@@ -96,7 +96,7 @@ export default function DevoteeCorner() {
         />
       </svg>
 
-      <section style={{ background: '#fff8f2' }} className="py-20 px-6">
+      <section id="contact" style={{ background: '#fff8f2' }} className="py-20 px-6">
         <div className="max-w-6xl mx-auto">
 
           {/* Header */}
@@ -115,7 +115,7 @@ export default function DevoteeCorner() {
               Devotee Corner
             </h2>
             <p className="mt-4 text-gray-600 font-sans font-light text-base max-w-xl mx-auto leading-relaxed">
-              Create an account to connect with devotees, access exclusive spiritual content, and receive daily deity darshan.
+              Connect with devotees, access exclusive spiritual content, and receive daily deity darshan.
             </p>
           </div>
 

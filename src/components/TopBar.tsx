@@ -1,5 +1,3 @@
-import React from 'react'
-
 export default function TopBar() {
   return (
     <div className="bg-purple-400 border-b border-gold-500/30 px-6 py-4 flex flex-col items-center gap-2">

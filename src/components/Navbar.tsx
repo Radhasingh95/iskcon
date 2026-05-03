@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react'
+import  { useState, useEffect } from 'react'
 
 const navLinks = [
   { label: 'Home', url: '#home' },
@@ -51,8 +51,12 @@ export default function Navbar() {
             <img src="/iskcon_logo.jpeg" alt="" />
           </div>
           <div className="leading-tight">
-            <p className="font-serif text-cream-100 text-base font-semibold tracking-wide">ISKCON</p>
+            <p className="font-serif text-gold-500 text-base font-semibold tracking-wide">ISKCON</p>
             <p className="text-gold-500 text-[10px] tracking-[0.2em] uppercase">Ghaziabad</p>
+          </div>
+          <div className="leading-tight">
+            <p className="font-serif text-cream-100 text-base font-semibold tracking-wide">Crossing Republik</p>
+            <p className="text-cream-100 text-[10px] tracking-[0.2em] ">Congregation</p>
           </div>
         </a>
 
